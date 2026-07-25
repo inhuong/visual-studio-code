@@ -62,13 +62,13 @@ export default {
   data() {
     return {
       products: [
-        { id: 1, ten: "Mun", mauSac: "Màu tam thể", gia: 2999, loai: "loai 1" },
-        { id: 2, ten: "Mây", mauSac: "Màu đen", gia: 3999, loai: "Loai 1" },
-        { id: 3, ten: "Miu", mauSac: "Mau xám trắng", gia: 2000, loai: "loai 3"}      ],
+        { id: 1, ten: "Bút chì", mauSac: "Màu hồng", gia: 2999, loai: "loai 1" },
+        { id: 2, ten: "Thước kẻ", mauSac: "Màu đen", gia: 3999, loai: "Loai 1" },
+        { id: 3, ten: "Cục tẩy", mauSac: "Mau xám trắng", gia: 2000, loai: "loai 3"}      ],
       formProduct: {
         id: null,
         ten: '',
-        mauSac: 'Màu Xanh',
+        mauSac: 'Màu hồng',
         gia: '',
         loai: ''
       }
